@@ -31,7 +31,7 @@
 
 # Secure-Chat
 
-This project was created with the main object of create a secure online message chat channel between users. You can take a look at the final Documentation on this [link](report/Final-Report.pdf) and the wiki report [here](https://github.com/MarshaGomez/Secure-Chat/wiki)
+This project was created with the main object of create a secure online message chat channel between users. You can take a look at the final Documentation on this [link](https://github.com/MarshaGomez/Secure-Chat/blob/main/report/Project%20Report.pdf) and the wiki report [here](https://github.com/MarshaGomez/Secure-Chat/wiki)
 
 - - - -
 
@@ -66,7 +66,8 @@ cd Secure-Chat/build
 **!startchat** [USERNAME]   | Start a new conversation with one of the available users.
 **!help**                   | Displays the explanation of all the possible commands. Help menu.
 **!exit**                   | Exits the chat secure message application or session that you're currently working in.
-  
+
+
 ## Credits
 
 This project was created by the following University of Pisa students:
